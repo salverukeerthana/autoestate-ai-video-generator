@@ -9,8 +9,7 @@ venv/
 __pycache__/
 *.pyc
 
-# Output videos
-outputs/
+
 
 # OS files
 .DS_Store
